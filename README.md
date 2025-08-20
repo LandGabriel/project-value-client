@@ -160,7 +160,5 @@ Maria Santos | Tech Solutions | RJ | 3000.00 | ...
 - Sanitização de dados de entrada
 - Confirmação para ações destrutivas
 
----
 
-**Desenvolvido com ❤️ usando React e tecnologias modernas**
 
